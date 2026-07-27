@@ -29,7 +29,7 @@ Google Docs Link:
 https://docs.google.com/document/d/1udleneqW3JP579FWUUvdYmy7Sh0i5YRIEuyYkSe11TQ/edit?usp=sharing
 
 GitHub Repository URL:
-(Paste your GitHub Repository URL here)
+https://github.com/Tigerwry/typescript-problem-solving
 
 Project Structure:
 
