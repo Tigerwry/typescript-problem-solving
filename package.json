@@ -1,0 +1,10 @@
+{
+  "name": "batch18-typescript",
+  "version": "1.0.0",
+  "private": true,
+  "devDependencies": {
+    "@types/node": "^20.14.0",
+    "ts-node": "10.9.0",
+    "typescript": "^5.4.5"
+  }
+}
