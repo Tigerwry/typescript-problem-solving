@@ -18,22 +18,23 @@
 
 ## Execution Procedure
 
+```bash
 npm install
 npm install -D typescript ts-node @types/node
 
 npx ts-node src/01.ts
-
+```
 node_modules is ignored using .gitignore.
 
-Google Docs Link:
-https://docs.google.com/document/d/1udleneqW3JP579FWUUvdYmy7Sh0i5YRIEuyYkSe11TQ/edit?usp=sharing
+## 🔗 Important Links
 
-GitHub Repository URL:
-https://github.com/Tigerwry/typescript-problem-solving
+* 📄 **Google Docs (Assignment):** [View Assignment Document](https://docs.google.com/document/d/1udleneqW3JP579FWUUvdYmy7Sh0i5YRIEuyYkSe11TQ/edit?usp=sharing)
+* 🐙 **GitHub Repository:** [Tigerwry/typescript-problem-solving](https://github.com/Tigerwry/typescript-problem-solving)
 
-Project Structure:
+## 📁 Project Structure
 
-project/
+```text
+Batch18-TypeScript/
 │
 ├── src/
 │   ├── 01.ts
@@ -52,7 +53,7 @@ project/
 │   ├── 14.ts
 │   └── 15.ts
 │
-├── README.md
+├── .gitignore
 ├── package.json
 ├── tsconfig.json
-└── .gitignore
+└── README.md
