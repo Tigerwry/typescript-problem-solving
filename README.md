@@ -26,7 +26,7 @@ npx ts-node src/01.ts
 node_modules is ignored using .gitignore.
 
 Google Docs Link:
-(Paste your Google Docs link here)
+https://docs.google.com/document/d/1udleneqW3JP579FWUUvdYmy7Sh0i5YRIEuyYkSe11TQ/edit?usp=sharing
 
 GitHub Repository URL:
 (Paste your GitHub Repository URL here)
